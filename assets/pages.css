@@ -1,0 +1,13 @@
+.page main > h1{font-size:30px;line-height:1.3;color:#111;margin:.2rem 0 1rem;max-width:640px}
+.lead{font-size:17px;color:#444;line-height:1.8;max-width:620px}
+main section{padding:2.2rem 0;border-bottom:1px solid #E5E1DA}
+main section:last-of-type{border-bottom:none}
+.crumbs{font-size:12px;color:#999;margin-bottom:1rem}.crumbs a{color:#D85A30;text-decoration:none}
+.faq details{background:#F5F2ED;border-radius:10px;padding:.9rem 1.1rem;margin-bottom:10px}
+.faq summary{font-weight:600;color:#222;cursor:pointer;font-size:15px}
+.faq details p{margin:.7rem 0 0;font-size:14px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.25rem}
+.pills a{background:#FEF3EE;color:#B84A22;font-size:13px;font-weight:600;padding:7px 14px;border-radius:20px;text-decoration:none}
+.pills a:hover{background:#F0997B;color:#4A1B0C}
+.pc ul{list-style:none;margin:.6rem 0 0}.pc li{font-size:13px;color:#666;line-height:1.6}
+@media(max-width:540px){.page main>h1{font-size:25px}}

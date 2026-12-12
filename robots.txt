@@ -13,6 +13,6 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Content-Signal: ai-train=no, search=yes, ai-input=no
+Content-Signal: ai-train=no, search=yes, ai-input=yes
 
 Sitemap: https://vlidne.fitness/sitemap.xml
