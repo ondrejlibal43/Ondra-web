@@ -146,6 +146,14 @@
 
     /* TIMELINE */
     .timeline { display: flex; flex-direction: column; gap: 0; margin-top: 1.5rem; }
+    .topic-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-top: 1.25rem; }
+    .topic-card { display: flex; flex-direction: column; background: #F5F2ED; border-radius: 12px; padding: 1.2rem 1rem; text-decoration: none; transition: transform .15s, background .15s; }
+    .topic-card.warm { background: #FEF3EE; }
+    .topic-card:hover { transform: translateY(-2px); background: #FEF3EE; }
+    .topic-ic { font-size: 22px; margin-bottom: 0.6rem; }
+    .topic-t { font-size: 15px; font-weight: 700; color: #111; margin-bottom: 0.4rem; }
+    .topic-d { font-size: 13px; color: #666; line-height: 1.6; }
+    @media (max-width: 540px) { .topic-grid { grid-template-columns: 1fr; } }
     .tl-item { display: flex; gap: 0; position: relative; }
     .tl-left { display: flex; flex-direction: column; align-items: center; flex-shrink: 0; width: 56px; }
     .tl-dot { width: 36px; height: 36px; border-radius: 50%; background: #FEF3EE; border: 2px solid #D85A30; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0; z-index: 1; }
@@ -346,11 +354,11 @@
 
         <section id="temata-cz">
       <h2>Co zrovna řešíš?</h2>
-      <ul style="margin:1rem 0 0 1.25rem;line-height:2;font-size:15px">
-        <li><a href="/osobni-trener-brno/">Osobní trenér Brno: ceník a jak to funguje</a></li>
-        <li><a href="/posilovna-pro-zeny-brno/">Posilovna pro ženy v Brně, když se stydíš</a></li>
-        <li><a href="/prejidani-ze-stresu/">Přejídání ze stresu</a></li>
-      </ul>
+      <div class="topic-grid">
+        <a class="topic-card" href="/osobni-trener-brno/"><span class="topic-ic">🏋️‍♂️</span><span class="topic-t">Osobní trenér Brno</span><span class="topic-d">Ceník, kde trénujeme a jak to probíhá</span></a>
+        <a class="topic-card warm" href="/posilovna-pro-zeny-brno/"><span class="topic-ic">🙈</span><span class="topic-t">Stydíš se jít do posilovny?</span><span class="topic-d">Jak začít, aby ses necítila jako na zkoušce</span></a>
+        <a class="topic-card" href="/prejidani-ze-stresu/"><span class="topic-ic">🧡</span><span class="topic-t">Přejídání ze stresu</span><span class="topic-d">Moje zkušenost a co mi pomáhá</span></a>
+      </div>
     </section>
 
     <section id="kontakt-cz">
