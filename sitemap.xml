@@ -2,8 +2,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vlidne.fitness/</loc>
-    <lastmod>2026-08-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-12</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://vlidne.fitness/osobni-trener-brno/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vlidne.fitness/strach-z-posilovny/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vlidne.fitness/silovy-trenink-a-mentalni-pohoda/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vlidne.fitness/zachvatove-prejidani-a-trenink/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vlidne.fitness/hubnuti-s-lekarem-a-silovy-trenink/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>
