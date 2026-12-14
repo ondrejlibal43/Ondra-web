@@ -149,6 +149,12 @@
     .price-cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-top: 0; }
     .loc-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 1.25rem; }
     @media (max-width: 640px) { .price-cols, .loc-cols { grid-template-columns: 1fr; } }
+    .wa-float { display: none; }
+    @media (max-width: 640px) {
+      .wa-float { position: fixed; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom)); transform: translate(-50%, 20px); z-index: 50; display: inline-flex; align-items: center; gap: 8px; background: #D85A30; color: #fff; font-size: 15px; font-weight: 600; text-decoration: none; padding: 13px 22px; min-height: 48px; border-radius: 999px; box-shadow: 0 4px 14px rgba(0,0,0,.18); opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s; }
+      .wa-float.show { opacity: 1; pointer-events: auto; transform: translate(-50%, 0); }
+      .wa-float:active { background: #B84A22; }
+    }
     .topic-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-top: 1.25rem; }
     .topic-card { display: flex; flex-direction: column; background: #F5F2ED; border-radius: 12px; padding: 1.2rem 1rem; text-decoration: none; transition: transform .15s, background .15s; }
     .topic-card.warm { background: #FEF3EE; }
@@ -405,5 +411,20 @@
   </main>
   </div>
 </div>
+<a class="wa-float" id="wa-float" href="https://wa.me/420731941722?text=Ahoj%20Ondro%2C%20ozývám%20se%20kvůli%20úvodnímu%20setkání." target="_blank" rel="noopener" aria-label="Napsat Ondrovi na WhatsApp">💬 Napsat na WhatsApp</a>
+<script>
+(function(){
+  var b=document.getElementById('wa-float'), k=document.getElementById('kontakt-cz');
+  if(!b) return;
+  function upd(){
+    var past = window.scrollY > 500;
+    var r = k ? k.getBoundingClientRect() : null;
+    var atContact = r && r.top < window.innerHeight && r.bottom > 0;
+    b.classList.toggle('show', past && !atContact);
+  }
+  window.addEventListener('scroll', upd, {passive:true}); upd();
+  b.addEventListener('click', function(){ if (window.gtag) gtag('event','click_whatsapp_float'); });
+})();
+</script>
 </body>
 </html>
