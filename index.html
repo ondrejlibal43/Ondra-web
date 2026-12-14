@@ -146,6 +146,9 @@
 
     /* TIMELINE */
     .timeline { display: flex; flex-direction: column; gap: 0; margin-top: 1.5rem; }
+    .price-cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-top: 0; }
+    .loc-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 1.25rem; }
+    @media (max-width: 640px) { .price-cols, .loc-cols { grid-template-columns: 1fr; } }
     .topic-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-top: 1.25rem; }
     .topic-card { display: flex; flex-direction: column; background: #F5F2ED; border-radius: 12px; padding: 1.2rem 1rem; text-decoration: none; transition: transform .15s, background .15s; }
     .topic-card.warm { background: #FEF3EE; }
@@ -280,7 +283,7 @@
         </div>
       </div>
 
-      <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px; margin-top:0;">
+      <div class="price-cols">
 
         <div style="background:#fff; border:1.5px solid #E5E1DA; border-radius:14px; padding:1.75rem 1.5rem; display:flex; flex-direction:column; text-align:center;">
           <div style="font-size:28px; margin-bottom:0.75rem;">💻</div>
@@ -338,7 +341,7 @@
 
     <section id="kde-cz">
       <h2>Kde trénujeme</h2>
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:1.25rem;">
+      <div class="loc-cols">
         <div class="loc-box" style="margin-top:0;">
           <div class="licon">📍</div>
           <div><h3>BIG ONE FITNESS Club</h3><p>Benešova 14, Brno · Po–Pá 6:30–21:30 · So–Ne 9:00–21:00</p><a href="https://maps.app.goo.gl/ZsfArmTcrFW99EcX8" target="_blank">Zobrazit gym →</a></div>
