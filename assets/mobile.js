@@ -16,10 +16,18 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a');
     if (!a || !window.gtag) return;
-    var name = a.href.indexOf('https://wa.me/') === 0 ? (a.id === 'wa-float' ? 'click_whatsapp_float' : 'click_whatsapp')
-      : a.href.indexOf('https://tidycal.com/') === 0 ? 'click_tidycal'
-      : a.href.indexOf('mailto:') === 0 ? 'click_email' : null;
-    if (name) window.gtag('event', name, { page: window.location.pathname });
+    var h = a.href || '';
+    var name = h.indexOf('https://wa.me/') === 0 ? (a.id === 'wa-float' ? 'click_whatsapp_float' : 'click_whatsapp')
+      : h.indexOf('https://tidycal.com/') === 0 ? 'click_tidycal'
+      : h.indexOf('mailto:') === 0 ? 'click_email'
+      : /^https:\/\/(search\.google\.com\/local\/reviews|g\.page\/)/.test(h) ? 'click_google_reviews'
+      : /^https:\/\/(www\.)?(linkedin|tiktok)\.com\//.test(h) ? 'click_social' : null;
+    if (!name) return;
+    var loc = a.id === 'wa-float' ? 'float'
+      : a.closest('[class*="hero"]') ? 'hero'
+      : a.closest('.contact-box') ? 'kontakt'
+      : a.closest('footer, .footer') ? 'footer' : 'content';
+    window.gtag('event', name, { page: window.location.pathname, link_location: loc, transport_type: 'beacon' });
   });
 })();
 
