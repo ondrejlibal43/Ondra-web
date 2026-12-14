@@ -22,3 +22,5 @@
     if (name) window.gtag('event', name, { page: window.location.pathname });
   });
 })();
+
+document.querySelectorAll('.mmenu a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').open=false;});});
